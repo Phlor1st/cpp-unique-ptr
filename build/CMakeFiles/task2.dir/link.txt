@@ -1,1 +1,0 @@
-/usr/bin/c++ CMakeFiles/task2.dir/src/main.cpp.o CMakeFiles/task2.dir/src/uniq_ptr.cpp.o -o task2  -lpthread 
